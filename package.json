@@ -44,6 +44,8 @@
     "build:min": "node scripts/build-tokens.mjs && node scripts/check-locked.mjs && node scripts/check-callbacks.mjs && node scripts/check-tokens.mjs && node scripts/build-bundle.mjs --min",
     "build:esm": "esbuild src/index.ts --bundle --format=esm --platform=browser --target=es2022 --external:react --external:react-dom --jsx=transform --loader:.css=empty --outfile=dist/esm/index.js",
     "build:types": "rm -rf dist/types && tsc -p tsconfig.build.json && node scripts/fix-dts-extensions.mjs",
+    "dev:playground": "npm --prefix demo/playground install --no-audit --no-fund && npm --prefix demo/playground run dev",
+    "build:playground": "npm --prefix demo/playground install --no-audit --no-fund && npm --prefix demo/playground run build",
     "build:release": "npm run build:min && npm run build:esm && npm run build:types"
   },
   "peerDependencies": {

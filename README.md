@@ -68,6 +68,9 @@ Engine (framework-agnostic): `attachGlass`, `detachGlass`, `configureGlass({ str
 Motion: `createSpring`, `springs.{bouncy,smooth,snappy}` (same curves as the `--ul-ease-*` tokens).
 Hooks: `usePointerLight`, `useReducedMotion`, `useReducedTransparency`, `useMediaQuery`.
 
+## Playground
+Tune every `ULGlass` option live, copy the code and share a configuration as a link: `npm run dev:playground` (build: `npm run build:playground`). It runs on the repo source. See [demo/playground/README.md](demo/playground/README.md).
+
 ## Performance
 ```tsx
 <ULGlass quality="auto" />                 // default: governed (full within the budget, else lite)

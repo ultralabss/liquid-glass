@@ -11,3 +11,4 @@ examples/*/node_modules/
 examples/*/dist/
 # internal project brief (owner notes), not part of the public repo
 docs/BRIEF.md
+demo/playground/dist/
